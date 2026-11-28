@@ -1,0 +1,410 @@
+{
+  "version": 1,
+  "site": {
+    "name": "Tokhir Akhmedjanov",
+    "initials": "TA",
+    "role": "E-learning Content Developer",
+    "email": "akhmedjanov.tokhir@gmail.com",
+    "phone": "(+998 93) 561 7696",
+    "location": "Tashkent, Uzbekistan",
+    "cvUrl": "/Tokhir-Akhmedjanov-CV.pdf",
+    "footerNote": "Designed with care for learners, educators and the teams behind them."
+  },
+  "hero": {
+    "eyebrow": "Instructional designer · Digital education strategist",
+    "headline": "Learning that",
+    "accent": "moves people",
+    "tail": "forward.",
+    "description": "I turn complex subject matter into clear, engaging and accessible digital learning — from first storyboard to SCORM-ready deployment. Seventeen years in education technology, and still curious about what makes a lesson stick.",
+    "primaryCtaLabel": "Explore selected work",
+    "primaryCtaHref": "#projects",
+    "secondaryCtaLabel": "Get in touch",
+    "secondaryCtaHref": "#contact",
+    "portrait": "",
+    "portraitAlt": "Portrait of Tokhir Akhmedjanov",
+    "availability": "Open to collaborative projects",
+    "stats": [
+      { "value": "17+", "label": "Years in digital education" },
+      { "value": "7,000+", "label": "Learners supported" },
+      { "value": "11", "label": "Disciplines trained" },
+      { "value": "3", "label": "Working languages" }
+    ],
+    "socials": [
+      { "label": "LinkedIn", "url": "https://www.linkedin.com/in/tokhir-akhmedjanov" },
+      { "label": "Email", "url": "mailto:akhmedjanov.tokhir@gmail.com" }
+    ]
+  },
+  "about": {
+    "eyebrow": "A little about me",
+    "heading": "Bridging pedagogy, technology and real human needs.",
+    "lead": "I work at the intersection of advanced educational technology and modern pedagogy — helping organisations turn traditional curricula into learner-centred digital experiences.",
+    "paragraphs": [
+      "My practice covers the full learning ecosystem: instructional design, authoring with H5P and iSpring Suite, LMS administration, UX mapping, quality assurance and accessibility. I collaborate closely with subject-matter experts to build interactive didactic materials, branching simulations and gamified knowledge checks that work across devices.",
+      "I have trained educators to use digital authoring tools themselves, administered platforms for more than 7,000 active learners and contributed to the Uzbek localisation of Moodle and H5P. Accessibility is not an afterthought — every module I build is checked against WCAG 2.1 and Section 508."
+    ],
+    "facts": [
+      { "value": "Based in", "label": "Tashkent, Uzbekistan" },
+      { "value": "Focus", "label": "Instructional design & LMS strategy" },
+      { "value": "Tools", "label": "Moodle · H5P · iSpring · SCORM" },
+      { "value": "Standards", "label": "WCAG 2.1 · Section 508" }
+    ],
+    "quote": "Good educational technology never draws attention to itself. It simply lets someone understand something they could not understand before."
+  },
+  "experience": [
+    {
+      "role": "Distance Learning System Administrator & Instructional Designer",
+      "company": "Enera — Sanoat Energetika Guruhi LLC",
+      "location": "Tashkent, Uzbekistan",
+      "period": "02/2023 — Present",
+      "summary": "Designing interactive blended courses and administering the corporate learning platform at enterprise scale.",
+      "highlights": [
+        "Design SCORM-compliant asynchronous modules with SMEs, from storyboard to deployment.",
+        "Convert legacy static training material into responsive, device-agnostic learning experiences.",
+        "Administer the corporate LMS and provide high-level support for 7,000+ active learners.",
+        "Localise Moodle and H5P interfaces into Uzbek; maintain community language packages."
+      ],
+      "tags": ["Moodle", "H5P", "SCORM", "LMS admin", "Accessibility"],
+      "current": true
+    },
+    {
+      "role": "Distance Learning & Digital Library Support Officer",
+      "company": "TEAM University",
+      "location": "Tashkent, Uzbekistan",
+      "period": "11/2020 — 02/2023",
+      "summary": "Advanced LMS training, digital library delivery and learning-resource leadership.",
+      "highlights": [
+        "Run advanced Moodle workshops for academic staff and students.",
+        "Co-create blended modules with branching simulations and gamified knowledge checks.",
+        "Establish and structure the university's custom digital library system.",
+        "Supervise Learning Resource Center personnel and daily operations."
+      ],
+      "tags": ["Moodle", "Digital library", "Workshops", "LRC leadership"]
+    },
+    {
+      "role": "Scientific-Literary Editor",
+      "company": "Foreign Languages in Uzbekistan — fledu.uz",
+      "location": "Tashkent, Uzbekistan",
+      "period": "09/2018 — 09/2020",
+      "summary": "Editorial quality and academic publishing for an online journal and education portal.",
+      "highlights": [
+        "Proofread and evaluate publication copy against academic guidelines.",
+        "Track industry and scientific trends across education networks."
+      ],
+      "tags": ["Editing", "Academic publishing", "Quality assurance"]
+    },
+    {
+      "role": "Head of Department — Distance Learning & Interactive Content Development",
+      "company": "Republican Scientific and Practical Centre for Innovative Methods of Teaching Foreign Languages",
+      "location": "Tashkent, Uzbekistan",
+      "period": "01/2014 — 09/2018",
+      "summary": "National-scale distance education implementation and department leadership.",
+      "highlights": [
+        "Implement national distance education systems for in-service teacher retraining.",
+        "Supervise course architecture, pedagogy and curriculum development.",
+        "Coordinate nationwide educational technology projects and training initiatives.",
+        "Build high-performing teams through hiring, training and delegation."
+      ],
+      "tags": ["Strategy", "Curriculum", "Team leadership", "National programmes"]
+    },
+    {
+      "role": "LMS Moodle Main Administrator",
+      "company": "Central Institute of In-service and Re-training of Public Education Staff",
+      "location": "Tashkent, Uzbekistan",
+      "period": "09/2009 — 09/2011",
+      "summary": "Remote platform installation, configuration and tutor enablement across regions.",
+      "highlights": [
+        "Set up and configure Moodle across regional educational servers.",
+        "Support course administrators in seamless distance course delivery.",
+        "Deliver professional development workshops for tutors across 11 disciplines."
+      ],
+      "tags": ["Moodle", "Server setup", "Training"]
+    },
+    {
+      "role": "Local Consultant",
+      "company": "Asian Development Bank & Ministry of Public Education — UZB 1961",
+      "location": "Tashkent, Uzbekistan",
+      "period": "03/2008 — 10/2009",
+      "summary": "Technical guidance for national distance education infrastructure.",
+      "highlights": [
+        "Advise on large-scale IT infrastructure overhauls and network capacity.",
+        "Integrate Moodle environments into the national education system.",
+        "Translate the Moodle core language package into Uzbek.",
+        "Prepare training guidelines for editors, coordinators, tutors and administrators."
+      ],
+      "tags": ["ADB project", "Infrastructure", "Localisation", "Documentation"]
+    },
+    {
+      "role": "Instructor — Technology for Learning & Teaching (part time)",
+      "company": "Millat Umidi University",
+      "location": "Tashkent, Uzbekistan",
+      "period": "03/2026 — 05/2026",
+      "summary": "Teaching future educators to design synchronous and asynchronous learning.",
+      "highlights": [
+        "Deliver instruction on instructional design methodologies and learning technologies.",
+        "Train educators to build and deploy interactive, media-rich learning assets."
+      ],
+      "tags": ["Teaching", "Instructional design", "Authoring tools"]
+    },
+    {
+      "role": "Instructor — ICT in Teaching Foreign Languages",
+      "company": "Republican Scientific and Practical Centre — In-Service & Re-training",
+      "location": "Tashkent, Uzbekistan",
+      "period": "01/2014 — 09/2018",
+      "summary": "Practical digital content creation training for in-service teachers.",
+      "highlights": [
+        "Facilitate training on modern technologies for interactive content in online and offline classrooms.",
+        "Equip course participants with hands-on authoring-tool skills."
+      ],
+      "tags": ["Teacher training", "ICT", "Authoring tools"]
+    },
+    {
+      "role": "ICT Teacher",
+      "company": "Uzbekistan State World Languages University",
+      "location": "Tashkent, Uzbekistan",
+      "period": "09/2013 — 01/2014",
+      "summary": "Higher-education teaching in informatics, web design and digital graphics.",
+      "highlights": [
+        "Teach Informatics, IT, HTML/CSS web design and Adobe Photoshop.",
+        "Introduce future educators to interactive learning content creation."
+      ],
+      "tags": ["HTML/CSS", "Photoshop", "Teaching"]
+    },
+    {
+      "role": "ICT Teacher",
+      "company": "Tashkent International School named after Mirzo Ulug'bek",
+      "location": "Tashkent, Uzbekistan",
+      "period": "01/2011 — 01/2012",
+      "summary": "Curriculum design and ICT instruction for grades 5–12.",
+      "highlights": [
+        "Develop ICT curriculum, handouts and laboratory learning materials.",
+        "Teach Microsoft Office, foundational web design and digital graphics."
+      ],
+      "tags": ["Curriculum", "Grades 5–12", "Digital literacy"]
+    }
+  ],
+  "projects": [
+    {
+      "title": "Enterprise LMS Transformation",
+      "category": "Platform · Instructional design",
+      "year": "2023 — Now",
+      "description": "Reimagining static corporate training as responsive, SCORM-compliant modules — and keeping a 7,000-learner platform running smoothly.",
+      "tags": ["Moodle", "SCORM", "H5P", "UX"],
+      "link": "",
+      "image": "",
+      "metric": "7,000+ learners"
+    },
+    {
+      "title": "Moodle & H5P in Uzbek",
+      "category": "Localisation · Community",
+      "year": "2008 — Now",
+      "description": "Translating and maintaining the Uzbek language package for Moodle core and H5P, making digital learning accessible in a native language.",
+      "tags": ["Localisation", "Moodle", "H5P", "i18n"],
+      "link": "https://lang.moodle.org/local/amos/credits.php#credits-language-uz",
+      "image": "",
+      "metric": "2 ecosystems"
+    },
+    {
+      "title": "TEAM University Digital Library",
+      "category": "Platform · Learning resources",
+      "year": "2020 — 2023",
+      "description": "Establishing a custom digital library and leading the Learning Resource Center that supports students and academic staff.",
+      "tags": ["Digital library", "LRC", "Support"],
+      "link": "",
+      "image": "",
+      "metric": "Built from scratch"
+    },
+    {
+      "title": "National Teacher Re-training Rollout",
+      "category": "Programme · Strategy",
+      "year": "2014 — 2018",
+      "description": "Implementing national distance education systems for public-school teachers and coordinating nationwide training initiatives.",
+      "tags": ["National scale", "Distance education", "Curriculum"],
+      "link": "",
+      "image": "",
+      "metric": "Nationwide"
+    },
+    {
+      "title": "Interactive Video Research",
+      "category": "Research · Conference",
+      "year": "2025",
+      "description": "Presenting research on interactive video for foreign-language acquisition in distance learning systems at international forums.",
+      "tags": ["Research", "Interactive video", "ELT"],
+      "link": "",
+      "image": "",
+      "metric": "3 presentations"
+    },
+    {
+      "title": "Digital Literacy for Educators",
+      "category": "Training · Capacity building",
+      "year": "2011 — Present",
+      "description": "Workshops that give teachers and future educators practical confidence with authoring tools, LMS platforms and accessible design.",
+      "tags": ["Workshops", "Accessibility", "Capacity building"],
+      "link": "",
+      "image": "",
+      "metric": "11 disciplines"
+    }
+  ],
+  "skills": [
+    {
+      "title": "Learning platforms",
+      "note": "Administration, integration and localisation",
+      "items": [
+        { "name": "Moodle / iSpring LMS", "level": 96 },
+        { "name": "Custom LMS & CRM integrations", "level": 84 },
+        { "name": "SCORM deployment", "level": 88 },
+        { "name": "Platform UX mapping", "level": 82 }
+      ]
+    },
+    {
+      "title": "Authoring & media",
+      "note": "Building engaging, accessible assets",
+      "items": [
+        { "name": "H5P", "level": 95 },
+        { "name": "iSpring Suite Max", "level": 92 },
+        { "name": "Instructional design", "level": 94 },
+        { "name": "Adobe Photoshop", "level": 78 }
+      ]
+    },
+    {
+      "title": "Technical toolkit",
+      "note": "Web, systems and productivity",
+      "items": [
+        { "name": "HTML & CSS", "level": 76 },
+        { "name": "Network setup & provisioning", "level": 80 },
+        { "name": "Microsoft Office (Expert)", "level": 92 },
+        { "name": "QA & accessibility testing", "level": 90 }
+      ]
+    },
+    {
+      "title": "Professional strengths",
+      "note": "How I work with people and teams",
+      "items": [
+        { "name": "Collaboration with SMEs", "level": 94 },
+        { "name": "Project organisation", "level": 90 },
+        { "name": "Critical thinking", "level": 88 },
+        { "name": "Learner mentoring", "level": 92 }
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "Re-training Diploma in Informatics & Information Technology",
+      "school": "Tashkent University of Information Technologies",
+      "location": "Tashkent, Uzbekistan",
+      "period": "2007",
+      "detail": "Postgraduate re-training in informatics and IT."
+    },
+    {
+      "degree": "Master's Degree in Linguistics (English)",
+      "school": "Uzbekistan State World Languages University",
+      "location": "Tashkent, Uzbekistan",
+      "period": "2003 — 2005",
+      "detail": "Advanced linguistics and English-language studies."
+    },
+    {
+      "degree": "Bachelor's Degree in Translation (English)",
+      "school": "National University of Uzbekistan",
+      "location": "Tashkent, Uzbekistan",
+      "period": "1999 — 2003",
+      "detail": "English translation and cross-cultural communication."
+    }
+  ],
+  "certifications": [
+    { "title": "ELT Assessment Literacy", "issuer": "British Council, Tashkent", "year": "2024", "link": "" },
+    { "title": "Enhanced Instructional Methods of Distance Learning (EIMDL)", "issuer": "STEM-CA Project · US Embassy & Lingua Foundation", "year": "2020", "link": "" },
+    { "title": "LMS Moodle 3.8 — Advanced Participant Course", "issuer": "learn.moodle.net", "year": "2020", "link": "" },
+    { "title": "Pre-doctoral Research Visit — Digital Education Framework", "issuer": "DAAD · Johannes Gutenberg Mainz University, Germany", "year": "2018", "link": "" },
+    { "title": "Blended Learning Professional Course", "issuer": "NILE, UK · British Council", "year": "2017", "link": "" },
+    { "title": "Research Management Intensive Program", "issuer": "British Council, Tashkent", "year": "2011", "link": "" },
+    { "title": "Learning Technologies to the Classroom", "issuer": "British Council, UK", "year": "2011", "link": "" },
+    { "title": "Distance Education Management Course", "issuer": "Mugelsee Education Center, Berlin, Germany", "year": "2009", "link": "" },
+    { "title": "Webinar Certifications — Pearson, Cambridge, Macmillan", "issuer": "20+ webinars", "year": "2020", "link": "" }
+  ],
+  "publications": [
+    {
+      "title": "Enhancing Foreign Language Acquisition through Interactive Videos in Distance Learning Systems",
+      "venue": "3rd Uzbekistan–Azerbaijan Academic Forum on Educational Research & Innovation",
+      "year": "2025",
+      "link": ""
+    },
+    {
+      "title": "Enhancing Foreign Language Acquisition through Interactive Videos in Distance Learning Systems",
+      "venue": "6th International Conference on Interpreting & Translation Studies (ICTS)",
+      "year": "2025",
+      "link": ""
+    },
+    {
+      "title": "Reforms for Improvement of Education Effectiveness in Uzbekistan",
+      "venue": "International Workshop on Comparative Education (ICEPEL), Kuala Lumpur",
+      "year": "2010",
+      "link": ""
+    }
+  ],
+  "languages": [
+    { "name": "Uzbek", "level": "Native", "detail": "Mother tongue" },
+    { "name": "English", "level": "Fluent", "detail": "Academic & professional" },
+    { "name": "Russian", "level": "Proficient", "detail": "Professional working proficiency" }
+  ],
+  "references": [
+    {
+      "name": "Vicoriya Levinskaya",
+      "role": "Deputy Prorector, British Management University in Tashkent",
+      "phone": "+998 94 642 62 84",
+      "email": "vlevinskaya@gmail.com"
+    },
+    {
+      "name": "Saida Irgasheva",
+      "role": "Senior teacher, Millat Umidi University · Projects Coordinator, British Council",
+      "phone": "+998 93 385 96 08",
+      "email": "saida.irgasheva@gmail.com"
+    }
+  ],
+  "contact": {
+    "eyebrow": "Let's connect",
+    "heading": "Have a learning challenge",
+    "accent": "worth solving?",
+    "description": "I'm always interested in projects that make education clearer, more human and more accessible. Tell me what you're building.",
+    "email": "akhmedjanov.tokhir@gmail.com",
+    "phone": "(+998 93) 561 7696",
+    "location": "Tashkent, Uzbekistan",
+    "ctaLabel": "Start a conversation",
+    "socials": [
+      { "label": "LinkedIn", "url": "https://www.linkedin.com/in/tokhir-akhmedjanov" },
+      { "label": "Email", "url": "mailto:akhmedjanov.tokhir@gmail.com" }
+    ],
+    "telegramConfig": {
+      "botToken": "",
+      "chatId": ""
+    }
+  },
+  "theme": {
+    "accent": "ember",
+    "showGrain": true
+  },
+  "sectionOrder": [
+    "hero",
+    "about",
+    "experience",
+    "projects",
+    "skills",
+    "education",
+    "certifications",
+    "publications",
+    "languages",
+    "references",
+    "contact"
+  ],
+  "sectionVisibility": {
+    "hero": true,
+    "about": true,
+    "experience": true,
+    "projects": true,
+    "skills": true,
+    "education": true,
+    "certifications": true,
+    "publications": true,
+    "languages": true,
+    "references": true,
+    "contact": true
+  }
+}
