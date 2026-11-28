@@ -92,6 +92,32 @@ export async function writeFile(
   assertResponse(response, 'Publishing content')
 }
 
+// GitHub returns 409 when the file SHA changed between reading and writing.
+// Re-read the current SHA and retry instead of failing the publish attempt.
+export async function writeFileWithRetry(
+  token: string,
+  config: RepoConfig,
+  text: string,
+  message: string,
+  attempts = 3,
+): Promise<void> {
+  let lastError: unknown
+  for (let attempt = 0; attempt < attempts; attempt += 1) {
+    try {
+      const current = await readFile(token, config)
+      await writeFile(token, config, text, message, current.sha)
+      return
+    } catch (cause) {
+      lastError = cause
+      if (!(cause instanceof Error) || !cause.message.includes('Conflict (409)')) throw cause
+      if (attempt < attempts - 1) {
+        await new Promise((resolve) => setTimeout(resolve, 250 * (attempt + 1)))
+      }
+    }
+  }
+  throw lastError
+}
+
 export async function uploadImage(
   token: string,
   config: RepoConfig,

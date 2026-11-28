@@ -47,7 +47,7 @@ import {
   saveRepoConfig,
   uploadImage,
   verifyToken,
-  writeFile,
+  writeFileWithRetry,
 } from './github'
 
 type AnyRow = Record<string, unknown>
@@ -201,12 +201,11 @@ export default function AdminApp() {
     try {
       const current = await readFile(token, repo)
       JSON.parse(current.text) as Content
-      await writeFile(
+      await writeFileWithRetry(
         token,
         repo,
         `${JSON.stringify(content, null, 2)}\n`,
         'Update resume content from admin panel',
-        current.sha,
       )
       clearDraft()
       setStatus('Published. Your host will redeploy shortly.')
