@@ -3,7 +3,7 @@
   "site": {
     "name": "Tokhir Akhmedjanov",
     "initials": "TA",
-    "role": "E-learning Content Developer",
+    "role": "E-learning Content Developer and LMS Administrator",
     "email": "akhmedjanov.tokhir@gmail.com",
     "phone": "(+998 93) 561 7696",
     "location": "Tashkent, Uzbekistan",
@@ -522,7 +522,7 @@
       "link": ""
     },
     {
-      "title": "Enhancing Foreign Language Acquisition through Interactive Videos in Distance Learning Systems",
+      "title": "Bridging the Linguistic and Technical Gap: A Framework for Al-Assisted Moodle UI Localization into Uzbek",
       "venue": "6th International Conference on Interpreting & Translation Studies (ICTS)",
       "year": "2025",
       "link": ""
@@ -585,8 +585,8 @@
       }
     ],
     "telegramConfig": {
-      "botToken": "UmG6ULz+PeQb4AdThneApg4Xuaq4SokZwR9Fxpt7AVvBx3YbiuVfW6vARipFDV3xWl/8bkA99cU9GRnC3ReC4toqFAoZkAhF8Pi6qe6JBmX1D/AGRJKRgxloV1zUxbXgKlU0jdB1Ta3oofCEwbqQmX+FN2IiYgR0G3Su4/CKElxvx/eecE/lyXpWVxpXchcJzNSUNw1ZJzvWcrO2QkfVn/fKZUsh3JlGWqiiNpo8mvV7B3D5hObXzgs3E553UmIFRbNqxvCG4RyUVK+S7jsg8JOb5AdNTpmyHQIqlm+35M9TI0Ba8m+nEn+doe+YoIOySBHzVUw/vwGQGByIHDV14w==",
-      "chatId": "HVwHvVFG3WCvQ3psOwdhAj2UZFaE4AfWB8cdBQfYLFWVOJEAuOQc01EQEa/Y1fjSUWqWw6OaSW51X/ZG+lp8310mTpOX3KQB2h2la/ua03Fj8Ug2OJiN9rvO6sVbROxBnOFTNRKuXDhi0PBlo2ZCq7QXvTG6bh5/+5LAONdQbepZBaPBcG+rCpc1L/kdneFu1iOP2IDRArZ4bm1EsfBmPaSDCPvPK0DQo//vfpKcZi8bJ6Ka+82MLkEj6pdK/yyRQk7Jk67KP1gDjAgAapi/lZDF2LIBTOIoHtYnBntgO7gDkwHHJqeUTNt8bMxsaQFAf6gRLn9BZHL1/lUzVKnnOw=="
+      "botToken": "",
+      "chatId": ""
     }
   },
   "theme": {
